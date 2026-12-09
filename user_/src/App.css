@@ -1,0 +1,8 @@
+.myfooter
+{
+    min-height: auto;
+    padding-top: 10%;
+   display: flex;
+    bottom: 0;
+    width: 100%;
+}
